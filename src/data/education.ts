@@ -3,7 +3,27 @@ export interface Training {
   date: string
   details: string
 }
+export interface PreviousSchool {
+  level: string
+  name: string
+  location: string
+  period: string
+}
 
+export const previousSchools: PreviousSchool[] = [
+  {
+     level: 'Primary',
+    name: 'Alae Central Elementary School',
+    location: 'Alae, Manolo Fortich, Bukidnon',
+    period: '2011 – 2016',
+  },
+  {
+     level: 'Secondary',
+    name: 'Alae National Highschool',
+    location: 'Alae, Manolo Fortich, Bukidnon',
+    period: '2017 – 2021',
+  },
+]
 export const school = {
   name: 'Northern Bukidnon State College',
   program: 'Bachelor of Science in Information Technology',

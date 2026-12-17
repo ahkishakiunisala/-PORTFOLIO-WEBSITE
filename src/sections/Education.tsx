@@ -1,4 +1,4 @@
-import { school, trainings } from '../data/education'
+import { school, trainings, previousSchools } from '../data/education'
 import './Education.css'
 
 function Education() {
@@ -23,7 +23,18 @@ function Education() {
           ))}
         </ul>
       </article>
-
+      <h3 className="education__heading">Previous Schools</h3>
+      <ul className="education__list">
+        {previousSchools.map((item) => (
+          <li key={item.name} className="education__item">
+            <span className="education__date">{item.period}</span>
+            <span className="education__title">{item.name}</span>
+            <span className="education__details">
+              {item.level} &middot; {item.location}
+            </span>
+          </li>
+        ))}
+      </ul>
       <h3 className="education__heading">Seminars and Training</h3>
       <ul className="education__list">
         {trainings.map((item) => (
