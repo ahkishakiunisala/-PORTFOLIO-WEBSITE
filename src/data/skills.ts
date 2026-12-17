@@ -13,4 +13,8 @@ export const skillCategories: SkillCategory[] = [
       'VLAN configuration',
     ],
   },
+  {
+    category: 'Multimedia',
+    items: ['Video editing (school projects)'],
+  },
 ]

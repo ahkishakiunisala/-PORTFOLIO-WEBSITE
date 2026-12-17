@@ -4,6 +4,7 @@ import About from './sections/About'
 import Education from './sections/Education'
 import Certificates from './sections/Certificates'
 import Skills from './sections/Skills'
+import Experience from './sections/Experience'
 
 function App() {
   return (
@@ -15,9 +16,7 @@ function App() {
         <Education />
         <Certificates />
         <Skills />
-        <section id="experience" className="section">
-          <h2>Experience</h2>
-        </section>
+        <Experience />
         <section id="contact" className="section">
           <h2>Contact</h2>
         </section>
