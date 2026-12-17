@@ -1,0 +1,31 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 var(--space-3);
+  border: 2px solid var(--violet-600);
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.btn--primary {
+  background: var(--violet-600);
+  color: var(--white);
+}
+
+.btn--primary:hover {
+  background: var(--violet-700);
+  border-color: var(--violet-700);
+}
+
+.btn--outline {
+  background: transparent;
+  color: var(--violet-700);
+}
+
+.btn--outline:hover {
+  background: var(--lavender-100);
+}
