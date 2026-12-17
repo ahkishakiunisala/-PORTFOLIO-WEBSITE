@@ -1,0 +1,41 @@
+.about__text {
+  max-width: 44rem;
+}
+
+.about__highlights {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-2);
+  margin: var(--space-4) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about__card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: var(--space-3);
+  background: var(--white);
+  border: 1px solid var(--lavender-200);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.about__label {
+  color: var(--violet-600);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.about__value {
+  font-weight: 500;
+}
+
+@media (min-width: 700px) {
+  .about__highlights {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

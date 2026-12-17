@@ -1,17 +1,14 @@
 import Navbar from './components/Navbar'
+import Hero from './sections/Hero'
+import About from './sections/About'
 
 function App() {
   return (
     <>
       <Navbar />
       <main className="main">
-        <section id="home" className="section">
-          <h1>Ahkisha Mikelle Kiunisala</h1>
-          <p>Information Technology Student</p>
-        </section>
-        <section id="about" className="section">
-          <h2>About Me</h2>
-        </section>
+        <Hero />
+        <About />
         <section id="education" className="section">
           <h2>Education</h2>
         </section>
